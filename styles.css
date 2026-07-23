@@ -132,13 +132,19 @@ h1 em, h2 em { color: var(--berry); font-weight: 400; }
 .signature-card p { margin: 0; color: #beb5c4; }
 .signature-card.featured p { color: #493a29; }
 .menu-list-head { display: flex; justify-content: space-between; padding: 1rem 0 1.2rem; color: var(--gold); border-bottom: 1px solid rgba(255,255,255,.18); font-family: var(--serif); font-size: 1.6rem; }
-.menu-list-head span:last-child { color: #bdb3c3; font-family: var(--sans); font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.menu-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 5rem; }
+.menu-list-head > span:last-child { color: #bdb3c3; font-family: var(--sans); font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.size-columns, .item-prices { width: 9.5rem; display: grid; grid-template-columns: repeat(2, 1fr); align-items: center; text-align: center; }
+.size-columns b { padding: .45rem .2rem; color: var(--paper); background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.13); font-size: .65rem; }
+.size-columns b + b { border-left: 0; }
+.menu-list { display: grid; grid-template-columns: 1fr; }
 .menu-list > div { display: flex; align-items: baseline; gap: .7rem; padding: 1.12rem 0; border-bottom: 1px solid rgba(255,255,255,.09); }
 .menu-list span { font-size: .94rem; }
 .menu-list small { color: #aaa0b1; font-size: .65rem; text-transform: uppercase; }
 .menu-list i { flex: 1; border-bottom: 1px dotted rgba(255,255,255,.22); }
 .menu-list b { flex: 0 0 auto; font-size: .79rem; font-weight: 500; }
+.menu-list .item-prices span { padding-inline: .2rem; color: var(--paper); font-size: .79rem; }
+.menu-list .item-prices span + span { border-left: 1px solid rgba(255,255,255,.13); }
+.menu-list .single-price { width: 9.5rem; padding-right: .7rem; text-align: right; }
 .extras-layout { display: grid; grid-template-columns: 1.2fr .8fr; gap: 6rem; }
 .menu-list.compact { grid-template-columns: 1fr; }
 
@@ -200,6 +206,7 @@ footer small { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid v
   .signature-grid { grid-template-columns: 1fr; }
   .signature-card { min-height: 205px; }
   .menu-list { grid-template-columns: 1fr; }
+  .size-columns, .item-prices, .menu-list .single-price { width: 8.6rem; }
   .extras-layout { grid-template-columns: 1fr; }
   .visit-card { min-height: 580px; justify-content: flex-start; }
   .visit-decoration { right: 12%; bottom: 8%; }
@@ -216,7 +223,7 @@ footer small { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid v
   .price-banner span { flex-wrap: wrap; gap: .5rem 1rem; }
   .menu-list > div { gap: .45rem; }
   .menu-list span { font-size: .87rem; }
-  .menu-list b { font-size: .72rem; }
+  .menu-list b, .menu-list .item-prices span { font-size: .72rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
