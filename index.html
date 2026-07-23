@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muse's Mug Coffee Shop — inspired drinks, classic coffee, and a cozy place for your next chapter."
+    />
+    <meta name="theme-color" content="#2d2339" />
+    <title>Muse's Mug Coffee Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Italiana&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top" aria-label="Muse's Mug home">
+        <span class="wordmark-mark">M</span>
+        <span>Muse’s Mug</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit</a>
+        <a class="nav-cta" href="#menu">Explore the menu</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Coffee for the creatively inclined</p>
+          <h1 id="hero-title">Find your<br /><em>daily muse.</em></h1>
+          <p class="hero-intro">
+            Thoughtful coffee, playful flavors, and a little inspiration in every cup.
+            Welcome to your new favorite chapter.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">See the menu <span>↘</span></a>
+            <a
+              class="button button-quiet"
+              href="https://www.facebook.com/p/Muses-Mug-Coffee-Shop-61585998651430/"
+              target="_blank"
+              rel="noreferrer"
+            >Follow our story <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Muse's Mug logo illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="image-frame">
+            <img src="assets/muses-mug-logo.jpg" alt="Muse's Mug — framed sign, books, coffee cup, and musical notes" />
+          </div>
+          <div class="art-note note-top">Est. with imagination</div>
+          <div class="art-note note-bottom"><span>✦</span> Sip. Read. Dream.</div>
+        </div>
+
+        <div class="hero-side-note" aria-hidden="true">Inspired by muses · Poured with care</div>
+      </section>
+
+      <section class="ticker" aria-label="Shop highlights">
+        <div class="ticker-track">
+          <span>Espresso</span><b>✦</b><span>Specialty drinks</span><b>✦</b><span>Fresh pastries</span><b>✦</b><span>Good company</span><b>✦</b>
+          <span>Espresso</span><b>✦</b><span>Specialty drinks</span><b>✦</b><span>Fresh pastries</span><b>✦</b><span>Good company</span><b>✦</b>
+        </div>
+      </section>
+
+      <section class="story section-pad" id="story">
+        <div class="story-heading reveal">
+          <p class="eyebrow"><span></span> Our point of view</p>
+          <h2>A coffee shop with a <em>creative streak.</em></h2>
+        </div>
+        <div class="story-copy reveal">
+          <p class="story-lead">
+            Named for the spark that starts every great idea, Muse’s Mug is where coffee,
+            curiosity, and community meet.
+          </p>
+          <p>
+            Settle in with a classic, try a signature drink inspired by the muses, and let
+            the next good thought find you.
+          </p>
+          <a class="text-link" href="#menu">Meet the muses <span>→</span></a>
+        </div>
+        <div class="story-quote reveal" aria-hidden="true">
+          <span class="quote-mark">“</span>
+          <p>There is no<br />friend as loyal<br />as a book.</p>
+          <small>— Ernest Hemingway</small>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="menu-heading reveal">
+          <div>
+            <p class="eyebrow light"><span></span> The good stuff</p>
+            <h2 id="menu-title">Choose your<br /><em>inspiration.</em></h2>
+          </div>
+          <p>
+            From timeless espresso drinks to our muse-inspired signatures. Prices shown for
+            available sizes.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-tab="signature">Signatures</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-tab="hot">Hot</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-tab="cold">Cold</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-tab="blended">Blended</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-tab="bites">Bites + extras</button>
+        </div>
+
+        <div class="menu-panels reveal">
+          <div class="menu-panel active" id="signature" role="tabpanel">
+            <div class="price-banner">
+              <span>Hot <b>12 oz $6.50</b> <b>20 oz $7.25</b></span>
+              <span>Cold <b>16 oz $7.50</b> <b>20 oz $8.25</b></span>
+            </div>
+            <div class="signature-grid">
+              <article class="signature-card featured">
+                <span class="card-number">01</span><span class="card-glyph">♫</span>
+                <h3>Clio</h3><p>Swiss chocolate, coconut &amp; caramel</p>
+              </article>
+              <article class="signature-card">
+                <span class="card-number">02</span><span class="card-glyph">✦</span>
+                <h3>Erato</h3><p>White chocolate &amp; dark chocolate</p>
+              </article>
+              <article class="signature-card">
+                <span class="card-number">03</span><span class="card-glyph">☾</span>
+                <h3>Urania</h3><p>Peppermint &amp; mocha</p>
+              </article>
+              <article class="signature-card">
+                <span class="card-number">04</span><span class="card-glyph">♬</span>
+                <h3>Calliope</h3><p>Hazelnut &amp; mocha</p>
+              </article>
+              <article class="signature-card">
+                <span class="card-number">05</span><span class="card-glyph">✺</span>
+                <h3>Thalia</h3><p>Mocha &amp; pistachio</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="hot" role="tabpanel" hidden>
+            <div class="menu-list-head"><span>Hot drinks</span><span>12 oz&nbsp;&nbsp;&nbsp; 20 oz</span></div>
+            <div class="menu-list">
+              <div><span>Drip coffee</span><i></i><b>$3.00&nbsp;&nbsp; $3.50</b></div>
+              <div><span>Doppio</span><i></i><b>$2.75</b></div>
+              <div><span>Doppio con panna</span><i></i><b>$3.00</b></div>
+              <div><span>Americano</span><i></i><b>$4.00&nbsp;&nbsp; $4.50</b></div>
+              <div><span>Latte</span><i></i><b>$4.75&nbsp;&nbsp; $5.50</b></div>
+              <div><span>Cappuccino</span><i></i><b>$4.50&nbsp;&nbsp; $5.75</b></div>
+              <div><span>Mocha</span><i></i><b>$5.25&nbsp;&nbsp; $6.50</b></div>
+              <div><span>Caramel macchiato</span><i></i><b>$5.25&nbsp;&nbsp; $6.50</b></div>
+              <div><span>Chai tea latte</span><i></i><b>$4.75&nbsp;&nbsp; $5.25</b></div>
+              <div><span>Matcha tea latte</span><i></i><b>$4.75&nbsp;&nbsp; $5.25</b></div>
+              <div><span>Tea <small>16 oz</small></span><i></i><b>$3.00</b></div>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="cold" role="tabpanel" hidden>
+            <div class="menu-list-head"><span>Cold drinks</span><span>16 oz&nbsp;&nbsp;&nbsp; 24 oz</span></div>
+            <div class="menu-list">
+              <div><span>Iced coffee</span><i></i><b>$4.00&nbsp;&nbsp; $4.50</b></div>
+              <div><span>Cold brew</span><i></i><b>$4.75&nbsp;&nbsp; $5.25</b></div>
+              <div><span>Doppio</span><i></i><b>$3.00</b></div>
+              <div><span>Americano</span><i></i><b>$4.25&nbsp;&nbsp; $4.75</b></div>
+              <div><span>Latte</span><i></i><b>$5.25&nbsp;&nbsp; $6.00</b></div>
+              <div><span>Mocha</span><i></i><b>$5.75&nbsp;&nbsp; $6.50</b></div>
+              <div><span>Caramel macchiato</span><i></i><b>$5.75&nbsp;&nbsp; $6.50</b></div>
+              <div><span>Chai tea latte</span><i></i><b>$4.75&nbsp;&nbsp; $5.25</b></div>
+              <div><span>Matcha tea latte</span><i></i><b>$5.75&nbsp;&nbsp; $6.25</b></div>
+              <div><span>Tea</span><i></i><b>$4.25</b></div>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="blended" role="tabpanel" hidden>
+            <div class="menu-list-head"><span>Blended drinks</span><span>16 oz&nbsp;&nbsp;&nbsp; 24 oz</span></div>
+            <div class="menu-list">
+              <div><span>Coffee frappé</span><i></i><b>$5.50&nbsp;&nbsp; $6.00</b></div>
+              <div><span>Mocha frappé</span><i></i><b>$5.75&nbsp;&nbsp; $6.25</b></div>
+              <div><span>Caramel frappé</span><i></i><b>$5.75&nbsp;&nbsp; $6.25</b></div>
+              <div><span>Chai tea frappé</span><i></i><b>$5.75&nbsp;&nbsp; $6.25</b></div>
+              <div><span>Matcha tea frappé</span><i></i><b>$5.75&nbsp;&nbsp; $6.25</b></div>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="bites" role="tabpanel" hidden>
+            <div class="extras-layout">
+              <div>
+                <div class="menu-list-head"><span>Something to eat</span></div>
+                <div class="menu-list compact">
+                  <div><span>Egg bites</span><i></i><b>$5.00</b></div>
+                  <div><span>Mini quiche</span><i></i><b>$5.00</b></div>
+                  <div><span>Assorted pastries</span><i></i><b>$3.75</b></div>
+                  <div><span>Bagel</span><i></i><b>$3.00</b></div>
+                  <div><span>Bagel with cream cheese</span><i></i><b>$3.75</b></div>
+                </div>
+              </div>
+              <div>
+                <div class="menu-list-head"><span>Make it yours</span></div>
+                <div class="menu-list compact">
+                  <div><span>Extra shot</span><i></i><b>+$1.00</b></div>
+                  <div><span>Flavor shot</span><i></i><b>+$0.75</b></div>
+                  <div><span>Alternative milk</span><i></i><b>+$0.50</b></div>
+                  <div><span>Extra syrup</span><i></i><b>+$0.50</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit section-pad" id="visit">
+        <div class="visit-card reveal">
+          <p class="eyebrow light"><span></span> Your next chapter starts here</p>
+          <h2>Come for the coffee.<br /><em>Stay for the spark.</em></h2>
+          <p>
+            Follow Muse’s Mug on Facebook for opening updates, fresh specials, and the latest
+            from behind the counter.
+          </p>
+          <a
+            class="button button-gold"
+            href="https://www.facebook.com/p/Muses-Mug-Coffee-Shop-61585998651430/"
+            target="_blank"
+            rel="noreferrer"
+          >Visit us on Facebook <span>↗</span></a>
+          <div class="visit-decoration" aria-hidden="true"><span>☕</span><i>♫</i><b>✦</b></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="wordmark footer-mark" href="#top"><span class="wordmark-mark">M</span><span>Muse’s Mug</span></a>
+      <p>Inspired drinks for inspired people.</p>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="https://www.facebook.com/p/Muses-Mug-Coffee-Shop-61585998651430/" target="_blank" rel="noreferrer">Facebook ↗</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <small>© <span id="year"></span> Muse’s Mug Coffee Shop</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
